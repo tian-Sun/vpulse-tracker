@@ -54829,5 +54829,92 @@
       }
     ],
     "crawl_time": "2026-12-20 04:44:38"
+  },
+  "20261221": {
+    "artists": [
+      {
+        "name": "井柏然",
+        "rank": "TOP 1"
+      },
+      {
+        "name": "张凌赫",
+        "rank": "TOP 2"
+      },
+      {
+        "name": "王楚然",
+        "rank": "TOP 3"
+      },
+      {
+        "name": "田曦薇",
+        "rank": "TOP 4"
+      },
+      {
+        "name": "关晓彤",
+        "rank": "TOP 5"
+      },
+      {
+        "name": "刘宇宁",
+        "rank": "TOP 6"
+      },
+      {
+        "name": "白鹿",
+        "rank": "TOP 7"
+      },
+      {
+        "name": "王一博",
+        "rank": "TOP 8"
+      },
+      {
+        "name": "肖战",
+        "rank": "TOP 9"
+      },
+      {
+        "name": "梁洁",
+        "rank": "TOP 10"
+      }
+    ],
+    "dramas": [
+      {
+        "name": "早春晴朗",
+        "rank": "TOP 1"
+      },
+      {
+        "name": "今天是太阳雨",
+        "rank": "TOP 2"
+      },
+      {
+        "name": "兰香如故",
+        "rank": "TOP 3"
+      },
+      {
+        "name": "云初令",
+        "rank": "TOP 4"
+      },
+      {
+        "name": "逐玉",
+        "rank": "TOP 5"
+      },
+      {
+        "name": "此刻的生活",
+        "rank": "TOP 6"
+      },
+      {
+        "name": "难哄",
+        "rank": "TOP 7"
+      },
+      {
+        "name": "玉簟秋",
+        "rank": "TOP 8"
+      },
+      {
+        "name": "偷偷藏不住",
+        "rank": "TOP 9"
+      },
+      {
+        "name": "骄阳似我",
+        "rank": "TOP 10"
+      }
+    ],
+    "crawl_time": "2026-12-21 04:26:12"
   }
 }
